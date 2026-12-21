@@ -38,7 +38,7 @@ Toda análise termina com a tabela **impacto, probabilidade e severidade** e a m
 1. Instale o Hermes pela [documentação oficial](https://hermes-agent.nousresearch.com/docs).
 2. Clone este repositório:
    ```
-   git clone https://github.com/SEU-USUARIO/dio-agent-appsec.git
+   git clone https://github.com/elderandre/dio-agent-appsec.git
    cd dio-agent-appsec
    ```
 3. Abra o terminal **na pasta do projeto** e rode `hermes`. Aberto em outro lugar, ele não encontra os arquivos.
